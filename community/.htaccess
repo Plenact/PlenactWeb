@@ -1,0 +1,3 @@
+<IfModule mod_alias.c>
+RedirectMatch 301 ^/community/$ https://plenact.com/community/public
+</IfModule>
