@@ -1,4 +1,9 @@
-# Plenact website v5
+# Plenact website
+
+**Scope:** Current static introduction website; its v5 media/authoring history is retained below.
+See the [web documentation](doc/README.md), [shared platform matrix](../Doc/Platform-Status.md),
+and [documentation ownership](../Doc/Documentation-Map.md). An interactive synchronized planning
+client remains future work.
 
 This is a self-contained, static portfolio page for introducing Plenact as a personal iOS project. It is separate from the earlier website versions; those versions and the legacy API/demo wiring remain untouched.
 
@@ -13,7 +18,7 @@ The video is 120 seconds, six times v3's length, with 12 ten-second scenes cover
 Serve this folder with any static HTTP server so browsers can load the local video, for example:
 
 ```sh
-python3 -m http.server 8000 --directory www_v5
+python3 -m http.server 8000 --directory .
 ```
 
 The site has no build step, third-party scripts, analytics, API calls, account flows, or remote media dependencies.
